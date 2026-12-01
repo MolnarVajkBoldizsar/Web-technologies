@@ -1,0 +1,26 @@
+{
+  "push": [
+    "Fekvenyomás",
+    "Ferdepados kézisúlyzós nyomás",
+    "Vállból nyomás",
+    "Oldalemelés",
+    "Tárogatás csigán",
+    "Tricepsz letolás csigán"
+  ],
+  "pull": [
+    "Felhúzás",
+    "Lehúzás mellhez",
+    "Evezés rúddal",
+    "Ülő csigás evezés",
+    "Face pull",
+    "Bicepsz hajlítás"
+  ],
+  "legs": [
+    "Guggolás",
+    "Lábtoló",
+    "Román felhúzás",
+    "Combhajlítás gépen",
+    "Lábnyújtás gépen",
+    "Vádliemelés"
+  ]
+}

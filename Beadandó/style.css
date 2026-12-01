@@ -1,0 +1,414 @@
+/* Alapbeállítások: az egész oldal betűtípusa, színei és külső térköze. */
+body {
+    background-color: #eef6ff;
+    font-family: Arial, sans-serif;
+    margin: 50px;
+    padding: 0;
+    color: #333;
+}
+
+/* Felső navigációs menü és az abban található hivatkozások. */
+nav {
+    background-color: #2c3e50;
+    padding: 20px;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+nav ul li a:hover {
+    color: #f39c12;
+    text-decoration: underline;
+}
+
+/* Az oldal fő tartalmi területe: középre igazított, korlátozott szélességű panel. */
+#main-content {
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: lightblue;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Az AJAX-ból betöltött tartalom paneljei és a hibaállapot megjelenése. */
+.ajax-panel {
+    margin: 20px 0;
+    padding: 16px;
+    border-left: 4px solid #3498db;
+    background-color: #f8f9fa;
+}
+.ajax-panel h2 {
+    margin-top: 0;
+}
+.ajax-panel li + li {
+    margin-top: 6px;
+}
+.ajax-error {
+    border-left-color: #c0392b;
+    color: #c0392b;
+}
+
+/* Kiemelt szövegrész általános megjelenése. */
+.highlight {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* A képeket tartalmazó ábrák: középre igazítás, reszponzív méretezés és képaláírás. */
+.workout-split-figure {
+    margin: 20px 0;
+    text-align: center;
+}
+.workout-split-figure img {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+.workout-split-figure figcaption {
+    margin-top: 8px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* A főoldali kép ugyanazt az elrendezést kapja, mint a PPL-ábra. */
+.home-image {
+    margin: 20px 0;
+    text-align: center;
+}
+.home-image img {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+.home-image figcaption {
+    margin-top: 8px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Gyakorlatcsoportok és kártyáik rácsos elrendezése. */
+.exercise-group {
+    margin-top: 30px;
+}
+.exercise-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+.exercise-card {
+    padding: 14px;
+    border: 1px solid #dfe4ea;
+    border-radius: 6px;
+    background-color: #f8f9fa;
+}
+.exercise-card h3 {
+    margin: 0 0 8px;
+}
+.exercise-card p {
+    margin: 0;
+}
+@media (max-width: 600px) {
+    /* Keskeny képernyőn a kártyák egymás alá kerülnek. */
+    .exercise-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Edzésnapló: üzenetek, edzéskártyák, metaadatok és színminta. */
+.log-message {
+    margin: 16px 0;
+    color: #555;
+}
+.log-error {
+    color: #c0392b;
+}
+.workout-card {
+    margin-top: 20px;
+    padding: 18px;
+    border: 1px solid #dfe4ea;
+    border-radius: 6px;
+    background-color: #f8f9fa;
+}
+.workout-card h2 {
+    margin-top: 0;
+}
+.workout-exercise {
+    margin-top: 18px;
+}
+.workout-exercise h3 {
+    margin-bottom: 4px;
+}
+.set-count {
+    margin: 4px 0 0;
+    color: #555;
+}
+.workout-meta {
+    margin: 10px 0 0;
+}
+.color-swatch {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin-left: 6px;
+    border: 1px solid #999;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+.workout-note {
+    margin-bottom: 0;
+    white-space: pre-line;
+}
+
+/* Az edzésnaplóban és a gyakorlatlistákban megjelenő táblázatok. */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+table, th, td {
+    border: 1px solid #bdc3c7;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background-color: #34495e;
+    color: white;
+}
+tr:nth-child(even) {
+    background-color: #ecf0f1;
+}
+
+/* Az űrlap mezőinek közös alapstílusa és az edzésrögzítő szakaszok. */
+form {
+    display: flex;
+    flex-direction: column;
+}
+label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+input[type="text"], input[type="number"], input[type="date"], textarea, select {
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.workout-step {
+    margin: 20px 0;
+    padding: 18px;
+    border: 1px solid #dfe4ea;
+    border-radius: 6px;
+    background-color: #f8f9fa;
+}
+.workout-step h2 {
+    margin-top: 0;
+}
+
+/* A Push/Pull/Legs választó három oszlopos rácsa és állapotai. */
+.ppl-type-picker {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+}
+.ppl-type-option {
+    margin: 0;
+    cursor: pointer;
+}
+.ppl-type-option input {
+    position: absolute;
+    opacity: 0;
+}
+.ppl-type-option span {
+    display: block;
+    padding: 14px;
+    border: 2px solid #dfe4ea;
+    border-radius: 6px;
+    background-color: white;
+    text-align: center;
+}
+.ppl-type-option input:checked + span {
+    border-color: #3498db;
+    background-color: #eaf4fb;
+}
+.ppl-type-option input:focus-visible + span {
+    outline: 2px solid #2c3e50;
+    outline-offset: 2px;
+}
+.ppl-type-option small {
+    display: block;
+    margin-top: 5px;
+    color: #555;
+    font-weight: normal;
+}
+
+/* A bemelegítés jelölőnégyzete és az edzés további adatmezői. */
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 0;
+}
+.checkbox-label input {
+    margin: 0;
+}
+.workout-detail-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 16px 0;
+}
+.workout-detail-field > label {
+    margin-top: 0;
+}
+.workout-detail-field + .workout-detail-field {
+    padding-top: 12px;
+    border-top: 1px solid #e0e0e0;
+}
+.workout-detail-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    resize: vertical;
+}
+
+/* A JavaScript által létrehozott gyakorlat- és sorozatmezők elrendezése. */
+.exercise-field {
+    margin-top: 10px;
+    padding: 14px;
+    border: 1px solid #dfe4ea;
+    border-radius: 6px;
+    background-color: white;
+}
+.exercise-field-data {
+    display: flex;
+    flex-direction: column;
+}
+.exercise-field-data label {
+    margin-top: 0;
+}
+.set-count {
+    margin: 10px 0 0;
+    color: #555;
+    font-weight: bold;
+}
+.set-field {
+    display: grid;
+    grid-template-columns: minmax(100px, 1fr) minmax(0, 2fr) auto;
+    gap: 10px;
+    align-items: end;
+    margin-top: 8px;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+}
+.set-title {
+    align-self: center;
+    font-weight: bold;
+}
+.set-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.add-set-btn {
+    margin-top: 10px;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+/* Törlőgombok piros színe, valamint a sorozat- és gyakorlatmezők műveleti gombjai. */
+.delete-btn {
+    background-color: #c0392b;
+}
+.delete-btn:hover {
+    background-color: #e74c3c;
+}
+.remove-set-btn {
+    margin-top: 0;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+.remove-exercise-btn {
+    margin-top: 10px;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+/* Keskeny képernyőn a sorozat adatai és a PPL-választó egy oszlopba törnek. */
+@media (max-width: 600px) {
+    .set-field {
+        grid-template-columns: 1fr;
+    }
+    .set-details {
+        grid-template-columns: 1fr;
+    }
+    .ppl-type-picker {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* A gyakorlatok darabszámát jelző szöveg és az általános gombstílus. */
+#gyakorlat-szam {
+    margin-top: 8px;
+    color: #666;
+    font-size: 14px;
+}
+.btn {
+    margin-top: 20px;
+    padding: 10px 15px;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.btn:hover {
+    background-color: #2ecc71;
+}
+.btn.delete-btn {
+    background-color: #c0392b;
+}
+.btn.delete-btn:hover {
+    background-color: #e74c3c;
+}
+
+/* A letiltott gombok színe és kurzora felülírja az aktív gombszíneket. */
+.btn:disabled {
+    background-color: #95a5a6 !important;
+    cursor: not-allowed;
+}
+
+/* Űrlaphibák: a hibás mező kiemelése és a JS által megjelenített hibaüzenet. */
+.error-border {
+    border: 2px solid red !important;
+}
+.error-text {
+    color: red;
+    font-size: 12px;
+    margin-top: 5px;
+    display: none; /* JS fogja megjeleníteni */
+}

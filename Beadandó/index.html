@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>PPL Edzésnapló - Kezdőlap</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .welcome-box {
+            background-color: #e1f5fe;
+            padding: 15px;
+            border-left: 5px solid #03a9f4;
+        }
+    </style>
+    <script src="ajax.js" defer></script>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Főoldal</a></li>
+            <li><a href="gyakorlatok.html">Gyakorlatok</a></li>
+            <li><a href="uj_edzes.html">Új edzés</a></li>
+            <li><a href="naplo.html">Napló</a></li>
+        </ul>
+    </nav>
+
+    <div id="main-content">
+        <h1>Üdvözlünk a PPL Edzésnaplóban!</h1>
+        <p class="welcome-box">Ez az oldal segít nyomon követni a fejlődésedet.</p>
+        <section id="ajax-utmutato" class="ajax-panel" aria-live="polite">
+            <p>Az útmutató betöltése...</p>
+        </section>
+        <figure class="home-image">
+            <img src="képek/szett.jpg" alt="Edzőcipő, kézisúlyzók és ugrókötél edzéshez">
+            <figcaption>Edzéshez használt alapfelszerelés</figcaption>
+        </figure>
+        
+        <h2>Mi az a PPL?</h2>
+        <p>A PPL egy háromnapos felosztás, ami a következőkből áll:</p>
+        <!-- Számozott lista -->
+        <ol>
+            <li><strong>Push (Toló):</strong> Mell, váll, tricepsz</li>
+            <li><strong>Pull (Húzó):</strong> Hát, bicepsz</li>
+            <li><strong>Legs (Láb):</strong> Comb, vádli</li>
+        </ol>
+
+        <h2>Miért jó ez a módszer?</h2>
+        <!-- Pontozott lista -->
+        <ul>
+            <li>Megfelelő regenerációs időt hagy az izmoknak.</li>
+            <li>Gyakori stimulációt biztosít.</li>
+            <!-- Inline style (style attribútum) formázás -->
+            <li style="color: darkgreen; font-weight: bold;">Rendkívül rugalmasan alakítható!</li>
+        </ul>
+    </div>
+</body>
+</html>

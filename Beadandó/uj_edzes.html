@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Új edzés rögzítése</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- jQuery betöltése -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Főoldal</a></li>
+            <li><a href="gyakorlatok.html">Gyakorlatok</a></li>
+            <li><a href="uj_edzes.html">Új edzés</a></li>
+            <li><a href="naplo.html">Napló</a></li>
+        </ul>
+    </nav>
+
+    <div id="main-content">
+        <h1 id="form-title">Új edzés rögzítése</h1>
+        
+        <form id="edzes-form">
+            <section class="workout-step">
+                <h2>1. Válassz edzéstípust</h2>
+                <div class="ppl-type-picker">
+                    <label class="ppl-type-option" for="push">
+                        <input type="radio" id="push" name="tipus" value="push">
+                        <span>Push<small>Mell, váll, tricepsz</small></span>
+                    </label>
+                    <label class="ppl-type-option" for="pull">
+                        <input type="radio" id="pull" name="tipus" value="pull">
+                        <span>Pull<small>Hát, bicepsz</small></span>
+                    </label>
+                    <label class="ppl-type-option" for="legs">
+                        <input type="radio" id="legs" name="tipus" value="legs">
+                        <span>Legs<small>Láb, farizom</small></span>
+                    </label>
+                </div>
+                <span class="error-text" id="hiba-tipus" role="alert">Válassz edzéstípust a folytatáshoz.</span>
+            </section>
+
+            <div id="edzes-reszletek" hidden>
+                <section class="workout-step">
+                    <h2>2. Válassz gyakorlatot és rögzítsd a sorozatokat</h2>
+                    <p id="tipus-seged"></p>
+                    <div id="gyakorlat-lista"></div>
+                    <span id="gyakorlat-szam">0 / 6 gyakorlat</span>
+
+                    <button type="button" class="btn" id="add-exercise-btn">+ Gyakorlat hozzáadása</button>
+                </section>
+
+                <section class="workout-step">
+                    <h2>3. Edzés részletei</h2>
+                    <div class="workout-detail-field">
+                        <label for="jegyzet">Megjegyzés az edzéshez:</label>
+                        <textarea id="jegyzet" rows="4" placeholder="Hogy ment az edzés?"></textarea>
+                    </div>
+
+                    <div class="workout-detail-field">
+                        <label for="datum">Edzés dátuma:</label>
+                        <input type="date" id="datum" required>
+                        <span class="error-text" id="hiba-datum" role="alert">Add meg az edzés dátumát.</span>
+                    </div>
+
+                    <div class="workout-detail-field">
+                        <label class="checkbox-label" for="szabalyzat">
+                            <input type="checkbox" id="szabalyzat">
+                            Bemelegítést elvégeztem
+                        </label>
+                        <span class="error-text" id="hiba-check">A bemelegítés kötelező, pipáld be!</span>
+                    </div>
+
+                    <div class="workout-detail-field">
+                        <label for="hangulatSzin">Milyen színnel jelölnéd a mai formád?</label>
+                        <input type="color" id="hangulatSzin" value="#27ae60">
+                    </div>
+                </section>
+
+                <button type="button" class="btn" id="submit-btn">Edzés mentése</button>
+                <span class="error-text" id="hiba-mentes" role="alert"></span>
+            </div>
+        </form>
+    </div>
+
+    <!-- JAVASCRIPT ÉS JQUERY -->
+    <script src="uj_edzes.js"></script>
+</body>
+</html>
